@@ -6,12 +6,13 @@
 
 A deterministic, long-only paper-trading bot for the make.fun **Solana 1H Bar
 Paper Sprint (Dec 27)** on the `solana-bars-1h` template (`bars-forward-72h`,
-ranked by `net_pnl`). It buys capitulation washouts in tiers — a first tranche
-at -3% over 9 bars, topped up to a full 24.5%-of-equity seat at -4.5% and
-again at -6.5%, at most 4 seats, deepest first — with a falling-knife gate on
-the shallow tier, a reclaim sleeve for confirmed bounces still under their
-24-bar average, and patient exits (+3.5% take-profit, -6% stop, trailing stop
-armed at +2% with 1.5% give-back, 30-bar max hold). See
+ranked by `net_pnl`). It buys capitulation washouts in tiers — a full
+24.9%-of-equity seat at -2.8% over 9 bars, topped back up to a full seat at
+-4.2% and again at -6.5%, at most 4 seats, deepest first — with a
+falling-knife gate on the shallow tier, a reclaim sleeve for confirmed
+bounces still under their 24-bar average, and patient exits (+3.55%
+take-profit, -7% stop, trailing stop armed at +2.4% with 1.8% give-back,
+30-bar max hold). See
 [STRATEGY.md](STRATEGY.md) for the measurements behind the parameters.
 
 ## Run it
